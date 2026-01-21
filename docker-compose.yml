@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: backend
+      dockerfile: Dockerfile
+    container_name: caffeine-backend
+    ports: 
+      - "5000:5000"
+    volumes:
+      # 1. Syncs your local backend folder with the container
+      - ./backend:/app
+      # 2. Prevents your local node_modules from breaking the container
+      - /app/node_modules
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    container_name: caffeine-frontend
+    ports: 
+      - "3000:3000"
+    # Optional: Add this if you want "Hot Reloading" on the frontend too
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    restart: unless-stopped

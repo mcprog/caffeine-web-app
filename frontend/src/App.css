@@ -1,0 +1,52 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.header {
+  background-color: #6c757d;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 2px solid #343a40;
+}
+
+.category-filter,
+.sort-toggle {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.sort-toggle {
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.caffeine-list {
+  max-width: 1000px;
+  margin: 2rem auto;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+}
+
+.item {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.level {
+  width: 50px;
+  flex-shrink: 0;
+  background-color: #dc3545;
+  border-radius: 4px;
+}
